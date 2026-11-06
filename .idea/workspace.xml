@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="init">
+      <changelist_data name="Rakeshpalle11" email="" automatic="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Rakeshpalle11" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Rakeshpalle11&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Rakeshpalle11/model.git&quot;,
+    &quot;accountId&quot;: &quot;18d056b2-84ba-4cee-aa27-1d259d025ef6&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4374977286685198" />
+      <entry key="MS500" value="3.071298209858718" />
+      <entry key="S2" value="5.225163957637269" />
+      <entry key="S5" value="6.173424260196061" />
+      <entry key="S10" value="6.563956729142068" />
+      <entry key="S30" value="6.857647349894069" />
+      <entry key="S60" value="7.1556858372431575" />
+      <entry key="M2" value="9.069395419723193" />
+      <entry key="M5" value="18.40791241307692" />
+      <entry key="M10" value="29.565724240212543" />
+      <entry key="M15" value="35.95651352013985" />
+      <entry key="M30" value="44.70341217885015" />
+      <entry key="H1" value="50.30594580822787" />
+      <entry key="H2" value="53.50035272922506" />
+      <entry key="H4" value="55.209721752382535" />
+      <entry key="D1" value="56.695791539185784" />
+      <entry key="W1" value="56.95639605646836" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.7483046886130383E-91" />
+      <entry key="S5" value="4.977907805621772E-37" />
+      <entry key="S10" value="7.055428977667626E-19" />
+      <entry key="S30" value="8.908689033539636E-7" />
+      <entry key="S60" value="0.0010013258715137513" />
+      <entry key="M2" value="0.049749054456789225" />
+      <entry key="M5" value="0.8960320728388792" />
+      <entry key="M10" value="2.620850204711494" />
+      <entry key="M15" value="3.785610719481463" />
+      <entry key="M30" value="5.492060260203115" />
+      <entry key="H1" value="6.625251926779788" />
+      <entry key="H2" value="7.279386091613971" />
+      <entry key="H4" value="7.630968312661058" />
+      <entry key="D1" value="7.937246033129238" />
+      <entry key="W1" value="7.991004074146815" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3990761249209316" />
+      <entry key="MS500" value="3.0460685697099845" />
+      <entry key="S2" value="5.213783986996919" />
+      <entry key="S5" value="6.168102801109248" />
+      <entry key="S10" value="6.561143405602961" />
+      <entry key="S30" value="6.856672511329323" />
+      <entry key="S60" value="7.156099776447203" />
+      <entry key="M2" value="9.117138658610662" />
+      <entry key="M5" value="19.292103956421062" />
+      <entry key="M10" value="32.16919928560562" />
+      <entry key="M15" value="39.72528138535497" />
+      <entry key="M30" value="50.18313289824288" />
+      <entry key="H1" value="56.92370625523463" />
+      <entry key="H2" value="60.775607837206124" />
+      <entry key="H4" value="62.83852047002731" />
+      <entry key="D1" value="64.63266080359755" />
+      <entry key="W1" value="64.94734592539118" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LZaJF5r8PRbOxSqJOVPsMi3jRk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.prepare_data.executor": "Run",
+    "Python.verify.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/sunny/Documents/Project/model",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\sunny\Documents\Project\model" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ebb3072d7bdf-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.11879.98" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="" />
+      <created>1793663969915</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793663969915</updated>
+      <workItem from="1793665876652" duration="198000" />
+      <workItem from="1793666084154" duration="3592000" />
+      <workItem from="1793669815244" duration="568000" />
+      <workItem from="1793670397631" duration="922000" />
+      <workItem from="1793701041305" duration="5455000" />
+      <workItem from="1793921625922" duration="1069000" />
+      <workItem from="1793922705846" duration="56000" />
+      <workItem from="1793922773467" duration="233000" />
+      <workItem from="1793923134091" duration="404000" />
+      <workItem from="1793923550098" duration="231000" />
+      <workItem from="1793923893055" duration="37000" />
+      <workItem from="1793923969590" duration="631000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="init" />
+    <option name="LAST_COMMIT_MESSAGE" value="init" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/model$prepare_data.coverage" NAME="prepare_data Coverage Results" MODIFIED="1793708979504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$verify.coverage" NAME="verify Coverage Results" MODIFIED="1793667812611" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
