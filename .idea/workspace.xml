@@ -6,6 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="init">
       <changelist_data name="Rakeshpalle11" email="" automatic="false" />
+      <change afterPath="$PROJECT_DIR$/prepare_weather_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/train_eval.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/prepare_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/prepare_cycle_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,7 +41,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/Rakeshpalle11/model.git&quot;,
-    &quot;accountId&quot;: &quot;18d056b2-84ba-4cee-aa27-1d259d025ef6&quot;
+    &quot;accountId&quot;: &quot;dcb76577-2480-49b0-8a01-423ec0d91d51&quot;
   }
 }</component>
   <component name="NextEditCompletionFeaturesState">
@@ -120,8 +125,10 @@
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/Users/sunny/Documents/Project/model",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
@@ -158,7 +165,8 @@
       <workItem from="1793923134091" duration="404000" />
       <workItem from="1793923550098" duration="231000" />
       <workItem from="1793923893055" duration="37000" />
-      <workItem from="1793923969590" duration="631000" />
+      <workItem from="1793923969590" duration="1682000" />
+      <workItem from="1794486871101" duration="755000" />
     </task>
     <servers />
   </component>

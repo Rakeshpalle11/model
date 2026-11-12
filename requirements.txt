@@ -1,1 +1,7 @@
+
 pandas
+requests
+tensorflow
+scikit-learn
+xgboost
+numpy
