@@ -3,7 +3,7 @@ import requests
 import os
 
 # set data directory
-data_dir = r'D:\Rakesh_project\dataset\processed'
+data_dir = r'dataset/processed'
 
 # 1. load demand data
 df_demand = pd.read_csv(os.path.join(data_dir, 'clean_hourly_demand_2026.csv'))

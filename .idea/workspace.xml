@@ -4,13 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="init">
-      <changelist_data name="Rakeshpalle11" email="" automatic="false" />
-      <change afterPath="$PROJECT_DIR$/prepare_weather_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/train_eval.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/prepare_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/prepare_cycle_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    <list default="true" id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/prepare_weather_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/prepare_weather_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/train_eval.py" beforeDir="false" afterPath="$PROJECT_DIR$/train_eval.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,61 +42,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4374977286685198" />
-      <entry key="MS500" value="3.071298209858718" />
-      <entry key="S2" value="5.225163957637269" />
-      <entry key="S5" value="6.173424260196061" />
-      <entry key="S10" value="6.563956729142068" />
-      <entry key="S30" value="6.857647349894069" />
-      <entry key="S60" value="7.1556858372431575" />
-      <entry key="M2" value="9.069395419723193" />
-      <entry key="M5" value="18.40791241307692" />
-      <entry key="M10" value="29.565724240212543" />
-      <entry key="M15" value="35.95651352013985" />
-      <entry key="M30" value="44.70341217885015" />
-      <entry key="H1" value="50.30594580822787" />
-      <entry key="H2" value="53.50035272922506" />
-      <entry key="H4" value="55.209721752382535" />
-      <entry key="D1" value="56.695791539185784" />
-      <entry key="W1" value="56.95639605646836" />
+      <entry key="MS100" value="1.00000799064987" />
+      <entry key="MS500" value="1.140418941293383" />
+      <entry key="S2" value="2.6308150152858083" />
+      <entry key="S5" value="4.852658985843579" />
+      <entry key="S10" value="6.498164829124008" />
+      <entry key="S30" value="9.939924294501228" />
+      <entry key="S60" value="13.743017954248797" />
+      <entry key="M2" value="18.4946278713698" />
+      <entry key="M5" value="29.635251999028533" />
+      <entry key="M10" value="41.95609691366249" />
+      <entry key="M15" value="49.080763814269254" />
+      <entry key="M30" value="58.942505105892124" />
+      <entry key="H1" value="65.32151716615682" />
+      <entry key="H2" value="68.97841432650401" />
+      <entry key="H4" value="70.94078821843327" />
+      <entry key="D1" value="72.64981425762925" />
+      <entry key="W1" value="72.94979892364445" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.7483046886130383E-91" />
-      <entry key="S5" value="4.977907805621772E-37" />
-      <entry key="S10" value="7.055428977667626E-19" />
-      <entry key="S30" value="8.908689033539636E-7" />
-      <entry key="S60" value="0.0010013258715137513" />
-      <entry key="M2" value="0.049749054456789225" />
-      <entry key="M5" value="0.8960320728388792" />
-      <entry key="M10" value="2.620850204711494" />
-      <entry key="M15" value="3.785610719481463" />
-      <entry key="M30" value="5.492060260203115" />
-      <entry key="H1" value="6.625251926779788" />
-      <entry key="H2" value="7.279386091613971" />
-      <entry key="H4" value="7.630968312661058" />
-      <entry key="D1" value="7.937246033129238" />
-      <entry key="W1" value="7.991004074146815" />
+      <entry key="S2" value="4.601007994401447E-105" />
+      <entry key="S5" value="1.8413705592165626E-42" />
+      <entry key="S10" value="1.356971097450579E-21" />
+      <entry key="S30" value="1.1078888479503147E-7" />
+      <entry key="S60" value="3.531153792389223E-4" />
+      <entry key="M2" value="0.02954305674238162" />
+      <entry key="M5" value="0.7274309822834732" />
+      <entry key="M10" value="2.361436757167482" />
+      <entry key="M15" value="3.5314958406623984" />
+      <entry key="M30" value="5.304527032376083" />
+      <entry key="H1" value="6.511155744905697" />
+      <entry key="H2" value="7.216433232942222" />
+      <entry key="H4" value="7.597899974407911" />
+      <entry key="D1" value="7.931503059164801" />
+      <entry key="W1" value="7.990177836408156" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3990761249209316" />
-      <entry key="MS500" value="3.0460685697099845" />
-      <entry key="S2" value="5.213783986996919" />
-      <entry key="S5" value="6.168102801109248" />
-      <entry key="S10" value="6.561143405602961" />
-      <entry key="S30" value="6.856672511329323" />
-      <entry key="S60" value="7.156099776447203" />
-      <entry key="M2" value="9.117138658610662" />
-      <entry key="M5" value="19.292103956421062" />
-      <entry key="M10" value="32.16919928560562" />
-      <entry key="M15" value="39.72528138535497" />
-      <entry key="M30" value="50.18313289824288" />
-      <entry key="H1" value="56.92370625523463" />
-      <entry key="H2" value="60.775607837206124" />
-      <entry key="H4" value="62.83852047002731" />
-      <entry key="D1" value="64.63266080359755" />
-      <entry key="W1" value="64.94734592539118" />
+      <entry key="MS100" value="0.9526456121923468" />
+      <entry key="MS500" value="1.1294926896212167" />
+      <entry key="S2" value="2.61555696382926" />
+      <entry key="S5" value="4.833151757481219" />
+      <entry key="S10" value="6.483144278904469" />
+      <entry key="S30" value="9.93276429978708" />
+      <entry key="S60" value="13.739106392513708" />
+      <entry key="M2" value="18.520739442585718" />
+      <entry key="M5" value="30.35210645861378" />
+      <entry key="M10" value="44.30138314938668" />
+      <entry key="M15" value="52.59621420048213" />
+      <entry key="M30" value="64.23494575719165" />
+      <entry key="H1" value="71.82522594534565" />
+      <entry key="H2" value="76.19070994874326" />
+      <entry key="H4" value="78.53650679780372" />
+      <entry key="D1" value="80.58093728346566" />
+      <entry key="W1" value="80.93992205502802" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,6 +112,8 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.prepare_data.executor": "Run",
+    "Python.prepare_weather_data.executor": "Run",
+    "Python.train_eval.executor": "Run",
     "Python.verify.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -166,8 +164,17 @@
       <workItem from="1793923550098" duration="231000" />
       <workItem from="1793923893055" duration="37000" />
       <workItem from="1793923969590" duration="1682000" />
-      <workItem from="1794486871101" duration="755000" />
+      <workItem from="1794486871101" duration="1108000" />
     </task>
+    <task id="LOCAL-00001" summary="extraction weather data. train and evaluating models">
+      <option name="closed" value="true" />
+      <created>1794487781870</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794487781870</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -187,7 +194,8 @@
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="init" />
-    <option name="LAST_COMMIT_MESSAGE" value="init" />
+    <MESSAGE value="extraction weather data. train and evaluating models" />
+    <option name="LAST_COMMIT_MESSAGE" value="extraction weather data. train and evaluating models" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/model$prepare_data.coverage" NAME="prepare_data Coverage Results" MODIFIED="1793708979504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

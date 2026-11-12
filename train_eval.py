@@ -8,7 +8,7 @@ from sklearn.metrics import mean_absolute_error, root_mean_squared_error
 import numpy as np
 
 # load the prepared dataset
-data_dir = r'D:\Rakesh_project\dataset\processed'
+data_dir = r'dataset/processed'
 ml_file = os.path.join(data_dir, 'ml_ready_data.csv')
 df_final = pd.read_csv(ml_file)
 
