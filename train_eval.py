@@ -9,6 +9,7 @@ import numpy as np
 
 # load the prepared dataset
 data_dir = r'dataset/processed'
+results_dir = r'results'
 ml_file = os.path.join(data_dir, 'ml_ready_data.csv')
 df_final = pd.read_csv(ml_file)
 
@@ -46,9 +47,23 @@ for name, model in models.items():
 
     results[name] = {'MAE': mae, 'RMSE': rmse}
 
-# 5. display results
+# 5. display results and Save results to a file
 print("\n--- Model Evaluation Results ---")
 for name, metrics in results.items():
     print(f"{name}:")
     print(f"  MAE: {metrics['MAE']:.2f} bikes")
     print(f"  RMSE: {metrics['RMSE']:.2f} bikes\n")
+
+
+os.makedirs(results_dir, exist_ok=True)
+
+# Convert the dictionary into a Pandas DataFrame
+df_results = pd.DataFrame(results).T
+df_results.index.name = 'Model'
+df_results = df_results.reset_index()
+
+# Export to CSV
+results_file = os.path.join(results_dir, 'model_metrics.csv')
+df_results.to_csv(results_file, index=False)
+
+print(f"Metrics successfully saved to: {results_file}")

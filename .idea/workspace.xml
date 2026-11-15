@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/prepare_weather_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/prepare_weather_data.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/train_eval.py" beforeDir="false" afterPath="$PROJECT_DIR$/train_eval.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -42,61 +42,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.00000799064987" />
-      <entry key="MS500" value="1.140418941293383" />
-      <entry key="S2" value="2.6308150152858083" />
-      <entry key="S5" value="4.852658985843579" />
-      <entry key="S10" value="6.498164829124008" />
-      <entry key="S30" value="9.939924294501228" />
-      <entry key="S60" value="13.743017954248797" />
-      <entry key="M2" value="18.4946278713698" />
-      <entry key="M5" value="29.635251999028533" />
-      <entry key="M10" value="41.95609691366249" />
-      <entry key="M15" value="49.080763814269254" />
-      <entry key="M30" value="58.942505105892124" />
-      <entry key="H1" value="65.32151716615682" />
-      <entry key="H2" value="68.97841432650401" />
-      <entry key="H4" value="70.94078821843327" />
-      <entry key="D1" value="72.64981425762925" />
-      <entry key="W1" value="72.94979892364445" />
+      <entry key="MS100" value="1.0006096043980983" />
+      <entry key="MS500" value="1.2703654917024851" />
+      <entry key="S2" value="2.8677755984756748" />
+      <entry key="S5" value="5.061012896598392" />
+      <entry key="S10" value="6.603493669717349" />
+      <entry key="S30" value="8.108665556074634" />
+      <entry key="S60" value="9.286313425768903" />
+      <entry key="M2" value="13.119634837363215" />
+      <entry key="M5" value="25.532663095891394" />
+      <entry key="M10" value="40.38121204323832" />
+      <entry key="M15" value="49.451027860140876" />
+      <entry key="M30" value="62.515653587244316" />
+      <entry key="H1" value="71.24317852517555" />
+      <entry key="H2" value="76.3338010683124" />
+      <entry key="H4" value="79.09007024963097" />
+      <entry key="D1" value="81.50389312934618" />
+      <entry key="W1" value="81.92884921877697" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="4.601007994401447E-105" />
-      <entry key="S5" value="1.8413705592165626E-42" />
-      <entry key="S10" value="1.356971097450579E-21" />
-      <entry key="S30" value="1.1078888479503147E-7" />
-      <entry key="S60" value="3.531153792389223E-4" />
-      <entry key="M2" value="0.02954305674238162" />
-      <entry key="M5" value="0.7274309822834732" />
-      <entry key="M10" value="2.361436757167482" />
-      <entry key="M15" value="3.5314958406623984" />
-      <entry key="M30" value="5.304527032376083" />
-      <entry key="H1" value="6.511155744905697" />
-      <entry key="H2" value="7.216433232942222" />
-      <entry key="H4" value="7.597899974407911" />
-      <entry key="D1" value="7.931503059164801" />
-      <entry key="W1" value="7.990177836408156" />
+      <entry key="S2" value="1.0734756556267375E-142" />
+      <entry key="S5" value="1.630485271033993E-57" />
+      <entry key="S10" value="4.037926783786753E-29" />
+      <entry key="S30" value="3.4331449356219465E-10" />
+      <entry key="S60" value="1.965688091081361E-5" />
+      <entry key="M2" value="0.006970347267323102" />
+      <entry key="M5" value="0.40823608369743647" />
+      <entry key="M10" value="1.7690337411648616" />
+      <entry key="M15" value="2.9129424018789836" />
+      <entry key="M30" value="4.817628042064104" />
+      <entry key="H1" value="6.205137124660185" />
+      <entry key="H2" value="7.044809400429107" />
+      <entry key="H4" value="7.507008311518383" />
+      <entry key="D1" value="7.9156099101237505" />
+      <entry key="W1" value="7.987888623805799" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526456121923468" />
-      <entry key="MS500" value="1.1294926896212167" />
-      <entry key="S2" value="2.61555696382926" />
-      <entry key="S5" value="4.833151757481219" />
-      <entry key="S10" value="6.483144278904469" />
-      <entry key="S30" value="9.93276429978708" />
-      <entry key="S60" value="13.739106392513708" />
-      <entry key="M2" value="18.520739442585718" />
-      <entry key="M5" value="30.35210645861378" />
-      <entry key="M10" value="44.30138314938668" />
-      <entry key="M15" value="52.59621420048213" />
-      <entry key="M30" value="64.23494575719165" />
-      <entry key="H1" value="71.82522594534565" />
-      <entry key="H2" value="76.19070994874326" />
-      <entry key="H4" value="78.53650679780372" />
-      <entry key="D1" value="80.58093728346566" />
-      <entry key="W1" value="80.93992205502802" />
+      <entry key="MS100" value="0.953230931867156" />
+      <entry key="MS500" value="1.259087385075803" />
+      <entry key="S2" value="2.8617633580975554" />
+      <entry key="S5" value="5.056671100587481" />
+      <entry key="S10" value="6.600629062865731" />
+      <entry key="S30" value="8.107466022827056" />
+      <entry key="S60" value="9.28547345572277" />
+      <entry key="M2" value="13.12547556289493" />
+      <entry key="M5" value="25.93483340693152" />
+      <entry key="M10" value="42.138081398164566" />
+      <entry key="M15" value="52.350691490974846" />
+      <entry key="M30" value="67.32228274124492" />
+      <entry key="H1" value="77.44120772062364" />
+      <entry key="H2" value="83.37456577539896" />
+      <entry key="H4" value="86.59492051850916" />
+      <entry key="D1" value="89.41912331038606" />
+      <entry key="W1" value="89.91668308790535" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -108,31 +108,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.prepare_data.executor": "Run",
-    "Python.prepare_weather_data.executor": "Run",
-    "Python.train_eval.executor": "Run",
-    "Python.verify.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/sunny/Documents/Project/model",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.prepare_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_weather_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.train_eval.executor&quot;: &quot;Run&quot;,
+    &quot;Python.verify.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/sunny/Documents/Project/model&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\sunny\Documents\Project\model" />
@@ -164,7 +164,8 @@
       <workItem from="1793923550098" duration="231000" />
       <workItem from="1793923893055" duration="37000" />
       <workItem from="1793923969590" duration="1682000" />
-      <workItem from="1794486871101" duration="1108000" />
+      <workItem from="1794486871101" duration="2063000" />
+      <workItem from="1794698080904" duration="3165000" />
     </task>
     <task id="LOCAL-00001" summary="extraction weather data. train and evaluating models">
       <option name="closed" value="true" />
@@ -174,7 +175,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794487781870</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="weather data extracted and merged">
+      <option name="closed" value="true" />
+      <created>1794488038581</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1794488038581</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -195,10 +204,13 @@
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="init" />
     <MESSAGE value="extraction weather data. train and evaluating models" />
-    <option name="LAST_COMMIT_MESSAGE" value="extraction weather data. train and evaluating models" />
+    <MESSAGE value="weather data extracted and merged" />
+    <option name="LAST_COMMIT_MESSAGE" value="weather data extracted and merged" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/model$prepare_data.coverage" NAME="prepare_data Coverage Results" MODIFIED="1793708979504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/model$verify.coverage" NAME="verify Coverage Results" MODIFIED="1793667812611" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$train_eval.coverage" NAME="train_eval Coverage Results" MODIFIED="1794701173589" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$prepare_weather_data.coverage" NAME="prepare_weather_data Coverage Results" MODIFIED="1794487834514" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
