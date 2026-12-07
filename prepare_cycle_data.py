@@ -3,8 +3,8 @@ import glob
 import os
 
 # set paths
-input_path = r'C:\Users\sunny\Documents\Project\model\dataset\2026'
-output_dir = r'C:\Users\sunny\Documents\Project\model\dataset\processed'
+input_path = r'dataset/2026'
+output_dir = r'dataset/processed'
 
 # create output directory if it doesn't exist
 os.makedirs(output_dir, exist_ok=True)
