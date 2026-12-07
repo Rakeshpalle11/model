@@ -5,26 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2b5c363d-550d-4190-948c-837aacd002be" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/train_lstm.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/model.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/model.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/435JourneyDataExtract01Jan2026-15Jan2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/435JourneyDataExtract01Jan2026-15Jan2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/436JourneyDataExtract16Jan2026-31Jan2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/436JourneyDataExtract16Jan2026-31Jan2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/437JourneyDataExtract01Feb2026-14Feb2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/437JourneyDataExtract01Feb2026-14Feb2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/438JourneyDataExtract15Feb2026-28Feb2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/438JourneyDataExtract15Feb2026-28Feb2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/439JourneyDataExtract01Mar2026-15Mar2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/439JourneyDataExtract01Mar2026-15Mar2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/440JourneyDataExtract15Mar2026-31Mar2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/440JourneyDataExtract15Mar2026-31Mar2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/441JourneyDataExtract01Apr2026-15Apr2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/441JourneyDataExtract01Apr2026-15Apr2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/442JourneyDataExtract16Apr2026-30Apr2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/442JourneyDataExtract16Apr2026-30Apr2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/443JourneyDataExtract01May2026-16May2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/443JourneyDataExtract01May2026-16May2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/2026/444JourneyDataExtract17May2026-31May2026.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/2026/444JourneyDataExtract17May2026-31May2026.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dataset/processed/clean_hourly_demand_2026.csv" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/dataset/processed/ml_ready_data.csv" beforeDir="false" afterPath="$PROJECT_DIR$/dataset/processed/ml_ready_data.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/prepare_cycle_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/prepare_cycle_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/prepare_weather_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/prepare_weather_data.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/results/model_metrics.csv" beforeDir="false" afterPath="$PROJECT_DIR$/results/model_metrics.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/train_eval.py" beforeDir="false" afterPath="$PROJECT_DIR$/train_eval.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,61 +43,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1371518428267914E-8" />
-      <entry key="MS500" value="0.026806599814248704" />
-      <entry key="S2" value="0.5997925396137137" />
-      <entry key="S5" value="2.2822161933135394" />
-      <entry key="S10" value="6.045469185766344" />
-      <entry key="S30" value="13.914829131109856" />
-      <entry key="S60" value="18.028710266679294" />
-      <entry key="M2" value="23.429026683597048" />
-      <entry key="M5" value="36.8273404278027" />
-      <entry key="M10" value="52.16030457047177" />
-      <entry key="M15" value="61.487405052573735" />
-      <entry key="M30" value="74.92601005299542" />
-      <entry key="H1" value="83.91231895240583" />
-      <entry key="H2" value="89.15785685260462" />
-      <entry key="H4" value="91.9992510073551" />
-      <entry key="D1" value="94.48834095903837" />
-      <entry key="W1" value="94.92661702613549" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0008300647290462" />
+      <entry key="S2" value="1.5003492601659878" />
+      <entry key="S5" value="3.3963453918827455" />
+      <entry key="S10" value="6.7013390301168085" />
+      <entry key="S30" value="16.159043665663134" />
+      <entry key="S60" value="22.18592908233715" />
+      <entry key="M2" value="28.931745890664377" />
+      <entry key="M5" value="43.3009836747135" />
+      <entry key="M10" value="59.101162694564" />
+      <entry key="M15" value="68.66158203415426" />
+      <entry key="M30" value="82.42686792876769" />
+      <entry key="H1" value="91.6339119068377" />
+      <entry key="H2" value="97.01023547213175" />
+      <entry key="H4" value="99.9231601384669" />
+      <entry key="D1" value="102.47532620848796" />
+      <entry key="W1" value="102.92474940086046" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000327272950162" />
-      <entry key="S2" value="1.0874211085946373" />
-      <entry key="S5" value="1.5253296971171035" />
-      <entry key="S10" value="2.008149521432155" />
-      <entry key="S30" value="2.585658114267203" />
-      <entry key="S60" value="2.7799817061440395" />
-      <entry key="M2" value="2.8927214767006224" />
-      <entry key="M5" value="3.3425454554195606" />
-      <entry key="M10" value="4.703097357677048" />
-      <entry key="M15" value="5.8503651065147775" />
-      <entry key="M30" value="7.77078651957538" />
-      <entry key="H1" value="9.17603697533836" />
-      <entry key="H2" value="10.02853852132015" />
-      <entry key="H4" value="10.498398934695738" />
-      <entry key="D1" value="10.91410515422169" />
-      <entry key="W1" value="10.987671892889505" />
+      <entry key="MS100" value="2.6877607900286625E-50" />
+      <entry key="MS500" value="1.2186874417163193E-10" />
+      <entry key="S2" value="0.0036129944114324424" />
+      <entry key="S5" value="0.15557920145205806" />
+      <entry key="S10" value="0.641342399361355" />
+      <entry key="S30" value="1.7674036014440435" />
+      <entry key="S60" value="2.298392816981552" />
+      <entry key="M2" value="2.6302545395417276" />
+      <entry key="M5" value="3.217761013866115" />
+      <entry key="M10" value="4.614473973557529" />
+      <entry key="M15" value="5.776637625664363" />
+      <entry key="M30" value="7.721666765271472" />
+      <entry key="H1" value="9.146989773538536" />
+      <entry key="H2" value="10.012653020830504" />
+      <entry key="H4" value="10.490080752714904" />
+      <entry key="D1" value="10.912663418525193" />
+      <entry key="W1" value="10.987464530614817" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0016653032900132486" />
-      <entry key="MS500" value="0.2937457897759134" />
-      <entry key="S2" value="1.2824310781823554" />
-      <entry key="S5" value="3.442824038399754" />
-      <entry key="S10" value="7.754284423409592" />
-      <entry key="S30" value="16.350367678483906" />
-      <entry key="S60" value="20.724573282860007" />
-      <entry key="M2" value="26.27658836963786" />
-      <entry key="M5" value="40.14582526668292" />
-      <entry key="M10" value="56.84228261956468" />
-      <entry key="M15" value="67.3185163564755" />
-      <entry key="M30" value="82.682780127264" />
-      <entry key="H1" value="93.07972049707679" />
-      <entry key="H2" value="99.18157996346955" />
-      <entry key="H4" value="102.495104435657" />
-      <entry key="D1" value="105.40200147928404" />
-      <entry key="W1" value="105.91422488370596" />
+      <entry key="MS100" value="2.6233012785078317E-15" />
+      <entry key="MS500" value="0.0020295030888016295" />
+      <entry key="S2" value="0.6875032692177928" />
+      <entry key="S5" value="3.0211241972843292" />
+      <entry key="S10" value="6.956669242839478" />
+      <entry key="S30" value="17.714747971774397" />
+      <entry key="S60" value="24.3584749141507" />
+      <entry key="M2" value="31.49232853013681" />
+      <entry key="M5" value="46.48402548507959" />
+      <entry key="M10" value="63.68911784830842" />
+      <entry key="M15" value="74.4153392595456" />
+      <entry key="M30" value="90.13267009718854" />
+      <entry key="H1" value="100.7713246765508" />
+      <entry key="H2" value="107.01759612219614" />
+      <entry key="H4" value="110.41045507423567" />
+      <entry key="D1" value="113.38750465922776" />
+      <entry key="W1" value="113.91214412688757" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -195,7 +178,7 @@
       <workItem from="1795691957265" duration="1882000" />
       <workItem from="1795695589180" duration="553000" />
       <workItem from="1795697462769" duration="317000" />
-      <workItem from="1796677295445" duration="864000" />
+      <workItem from="1796677295445" duration="3855000" />
     </task>
     <task id="LOCAL-00001" summary="extraction weather data. train and evaluating models">
       <option name="closed" value="true" />
@@ -213,7 +196,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794488038581</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Final update to the model">
+      <option name="closed" value="true" />
+      <created>1796678606668</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796678606668</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -235,14 +226,15 @@
     <MESSAGE value="init" />
     <MESSAGE value="extraction weather data. train and evaluating models" />
     <MESSAGE value="weather data extracted and merged" />
-    <option name="LAST_COMMIT_MESSAGE" value="weather data extracted and merged" />
+    <MESSAGE value="Final update to the model" />
+    <option name="LAST_COMMIT_MESSAGE" value="Final update to the model" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/model$prepare_data.coverage" NAME="prepare_data Coverage Results" MODIFIED="1793708979504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/model$verify.coverage" NAME="verify Coverage Results" MODIFIED="1793667812611" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/model$prepare_cycle_data.coverage" NAME="prepare_cycle_data Coverage Results" MODIFIED="1795654514236" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/model$train_lstm.coverage" NAME="train_lstm Coverage Results" MODIFIED="1795688623129" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/model$train_eval.coverage" NAME="train_eval Coverage Results" MODIFIED="1795697470154" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/model$prepare_weather_data.coverage" NAME="prepare_weather_data Coverage Results" MODIFIED="1795654570839" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$prepare_cycle_data.coverage" NAME="prepare_cycle_data Coverage Results" MODIFIED="1796678677647" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$train_lstm.coverage" NAME="train_lstm Coverage Results" MODIFIED="1796679092094" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$train_eval.coverage" NAME="train_eval Coverage Results" MODIFIED="1796678735225" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/model$prepare_weather_data.coverage" NAME="prepare_weather_data Coverage Results" MODIFIED="1796678698722" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
